@@ -1,0 +1,44 @@
+{
+    "python.defaultInterpreterPath": "C:/Users/jackd/.venv-win/Scripts/python.exe",
+    "terminal.integrated.defaultProfile.windows": "PowerShell 7",
+    "terminal.integrated.profiles.windows": {
+        "PowerShell 7": {
+            "source": "PowerShell",
+            "args": [
+                "-NoExit",
+                "-Command",
+                ". 'j:/dev/wcde/shells/windows/PowerShell/profile.ps1'"
+            ]
+        },
+        "Command Prompt (dev)": {
+            "path": "C:\\WINDOWS\\System32\\cmd.exe",
+            "args": [
+                "/k",
+                "j:\\dev\\wcde\\shells\\windows\\cmd\\env\\git-cli-env.cmd"
+            ]
+        }
+    },
+    "files.eol": "\r\n",
+    "chat.tools.terminal.autoApprove": {
+        "rename-item": true
+    },
+    "files.autoSaveDelay": 5000,
+    "files.autoSave": "afterDelay",
+    "workbench.editorAssociations": {
+        "*.svg": "hediet.vscode-drawio-text"
+    },
+    "vim.easymotion": true,
+    "vim.incsearch": true,
+    "vim.useSystemClipboard": true,
+    "vim.useCtrlKeys": true,
+    "vim.hlsearch": true,
+    "vim.leader": "<space>",
+    "vim.enableNeovim": true,
+    "vim.neovimPath": "C:/tools/neovim/nvim-win64/bin/nvim.exe",
+    "vim.handleKeys": {
+       "<C-a>": false,
+       "<C-f>": false,
+       "<C-v>": false,
+       "<C-x>": false
+    }
+}
